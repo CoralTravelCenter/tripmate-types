@@ -37,3 +37,4 @@ export type ExecutorFinishedStatus = typeof ExecutorFinishedStatuses[number];
 
 export type ExecutorStatus = ExecutorProgressStatus | ExecutorFinishedStatus;
 
+export * from './inquisitor.js';
