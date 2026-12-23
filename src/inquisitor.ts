@@ -10,7 +10,7 @@ type AppwriteDocRawColumns = {
     _permissions: string;
 };
 
-export type OfferListsShape = AppwriteDocRawColumns & {
+export type OfferListShape = AppwriteDocRawColumns & {
     visible: Nullable<number>;
     idNumber: string;
     assigneeId: Nullable<string>;
