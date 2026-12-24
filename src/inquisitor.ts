@@ -23,10 +23,11 @@ export type OfferListShape = AppwriteDocRawColumns & {
     customer: Nullable<string>;
     protected: Nullable<number>;
     web_hits: Nullable<number>;
-    assigneeFullName: string;
-    officeName: string;
-    offersCount: number;
-    minCheckInDate: string;
-    maxCheckInDate: string;
-    offerClicks: number;
+    assignee_full_name: string;
+    office_name: string;
+    city: string;
+    offers_count: number;
+    min_check_in_date: string;
+    max_check_in_date: string;
+    offers_clicks: number;
 };
